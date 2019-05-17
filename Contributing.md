@@ -1,5 +1,3 @@
-# Contributing
-
 Contributions are welcome.  Here are some steps to get you started:
 1. Please start by forking the project on GitHub
 1. Check out your fork of the project
