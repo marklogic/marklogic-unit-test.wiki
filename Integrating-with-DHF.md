@@ -5,7 +5,7 @@ To use ml-unit-test within a [Data Hub Framework (DHF) project](https://marklogi
     }
     
     dependencies {
-      mlRestApi "com.marklogic:ml-unit-test-modules:0.11.1" // Set this to whatever version you want to use
+      mlBundle "com.marklogic:ml-unit-test-modules:1.0.beta" // Set this to whatever version you want to use
     }
     
     task copyUnitTestModules(type: Copy) {
