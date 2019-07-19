@@ -1,22 +1,4 @@
-Contributions are welcome.  Here are some steps to get you started:
-1. Please start by forking the project on GitHub
-1. Check out your fork of the project
-1. Make your changes
-1. Add tests to cover your changes
-1. Make sure the tests pass by running `gradle build test`
-1. Check in your changes to your fork on GitHub
-1. Once the changes are ready, create a pull request
-1. Wait for the pull request to be reviewed and accepted into the baseline
-
-## Testing
-Please make sure that all changes to the project include sufficient unit tests to cover the feature being added.  Pull 
-requests without automated tests will not be accepted.
-
-Tests can be added to  `{PROJECT}/marklogic-unit-test-client/src/test/ml-modules/root/test/suites` and can be ran with 
-the `gradle build test` target.
-
-If you're using an IDE with Junit support tests can be ran from the IDE by running the test at
-`{PROJECT}/marklogic-unit-test-client/src/test/java/com/marklogic/test/unit/ParameterizedTest.java`
+Contributions are welcome.  Please check out [CONTRIBUTING.md](https://github.com/marklogic-community/marklogic-unit-test/blob/master/CONTRIBUTING.md) for more details about how to contribute.
 
 ## Releasing
 
