@@ -5,7 +5,7 @@ Contributions are welcome.  Please check out [CONTRIBUTING.md](https://github.co
 To do a release:
 
 1. Increment the `version` property in `{PROJECT}/gradle.properties`
-2. In `{PROJECT}/`, run `github_changelog_generator --token $your-github-token --future-release v1.0.0`
+2. In `{PROJECT}/`, run `github_changelog_generator --token $your-github-token --future-release 1.0.0`
    - If running on Windows, you'll need to use different cache file paths, such as 
    `--cache-file C:\tmp\github-changelog-http-cache --cache-log C:\tmp\github-changelog-logger.log`. 
 3. Commit the CHANGELOG.md
