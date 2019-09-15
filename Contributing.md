@@ -33,12 +33,45 @@ To do a release:
 
 To publish this project, you need to publish both marklogic-unit-test-modules and marklogic-unit-test-client. 
 
-1. In `{PROJECT}/gradle.properties`, add these properties `myBintrayUser`, `myBintrayKey`
-1. `cd marklogic-unit-test-client`
-1. `gradle bintrayUpload`
-1. `cd ../marklogic-unit-test-modules`
-1. `gradle bintrayUpload`
-1. Open [marklogic-unit-test-modules](https://bintray.com/marklogic-community/Maven/marklogic-unit-test-modules) on 
-Bintray and click "Publish"
-1. Open [marklogic-unit-test-client](https://bintray.com/marklogic-community/Maven/marklogic-unit-test-client) on 
-Bintray and click "Publish"
+1. Configure Bintray Credentials
+   1. Edit `{PROJECT}/gradle.properties` and add the following properties
+      ```
+      myBintrayUser=<bintray username>
+      myBintrayKey=<bintray key>
+      ```
+1. Build and upload marklogic-unit-test-modules artifact
+   1. Edit `{PROJECT}/settings.gradle` and replace the contents with
+      ```
+      include "marklogic-unit-test-modules"
+      ```
+   1. Upload the marklogic-unit-test-modules artifact using gradle
+      ```
+      gradle bintrayUpload
+      ```
+1. Build and upload marklogic-unit-test-client artifact
+   1. Edit `{PROJECT}/settings.gradle` and replace the contents with
+      ```
+      include "marklogic-unit-test-client"
+      ```
+   1. Upload the marklogic-unit-test-client artifact using gradle
+      ```
+      gradle bintrayUpload
+      ```
+1. Build and upload marklogic-junit5
+   1. Edit `{PROJECT}/settings.gradle` and replace the contents with
+      ```
+      include "marklogic-junit5"
+      ```
+   1. Upload the marklogic-junit5 artifact using gradle
+      ```
+      gradle bintrayUpload
+      ```
+1. Publish the marklogic-unit-test-modules artifact
+   1. Open [marklogic-unit-test-modules](https://bintray.com/marklogic-community/Maven/marklogic-unit-test-modules) on Bintray
+   1. Click "Publish"
+1. Publish the marklogic-unit-test-client artifact
+   1. Open [marklogic-unit-test-client](https://bintray.com/marklogic-community/Maven/marklogic-unit-test-client) on Bintray
+   1. Click "Publish"
+1. Publish the marklogic-unit-test-client artifact
+   1. Open [marklogic-junit5](https://bintray.com/marklogic-community/Maven/marklogic-junit5) on Bintray
+   1. Click "Publish"
